@@ -1,4 +1,4 @@
-# ![logo](/o365ToSplunkDataImport/appIcon.png?raw=true) Welcome to the Office 365 to Splunk data import app wiki!
+# ![logo](https://raw.githubusercontent.com/Microsoft/o365tosplunkdataimportapp/master/o365ToSplunkDataImport/appIcon.png) Welcome to the Office 365 to Splunk data import app wiki!
 
 ## Getting started
 * [[App user|App-user---Getting-started]]
