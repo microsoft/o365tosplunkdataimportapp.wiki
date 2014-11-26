@@ -1,3 +1,12 @@
+## Install the app from Splunk marketplace
+* Navigate to your Splunk Enterprise web user interface, for example: http://yoursplunkserver:8000/ and login
+* Go to Manage Apps
+* Click on "Find more apps online"
+* Using the search box, search for "Office 365"
+* Click on "Install free"
+* You may be asked to login with your Splunk.com credentials
+* A message will appear indicating that the app was successfully installed
+
 ## Install the app from downloaded package
 * Navigate to https://apps.splunk.com/app/1912/
 * Download the latest version of the app
