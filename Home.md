@@ -1,8 +1,8 @@
-# ![logo](https://raw.githubusercontent.com/Microsoft/o365tosplunkdataimportapp/master/o365ToSplunkDataImport/appIcon.png) Welcome to the Office 365 to Splunk data import app wiki!
+# Welcome to the Office 365 to Splunk data import app wiki!
 
 ## Getting started
-* [[App user|App-user---Getting-started]]
-* [[App engineer|App-engineer---Getting-started]]
+* [[App user|App-user-getting-started]]
+* [[App engineer|App-engineer-getting-started]]
 
 ## Feedback
 * [StackOverflow](http://stackoverflow.com/questions/tagged/o365tosplunkapp)
